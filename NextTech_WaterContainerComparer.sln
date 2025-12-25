@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36811.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NextTech_WaterContainerComparer", "NextTech_WaterContainerComparer.csproj", "{3FE4229F-820C-4EB3-8214-1BEA36A83F1A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3FE4229F-820C-4EB3-8214-1BEA36A83F1A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FE4229F-820C-4EB3-8214-1BEA36A83F1A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FE4229F-820C-4EB3-8214-1BEA36A83F1A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FE4229F-820C-4EB3-8214-1BEA36A83F1A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C47B6C97-20F3-4DC8-AA5B-91E62A5C01FE}
+	EndGlobalSection
+EndGlobal
